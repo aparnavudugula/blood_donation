@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="30" x2="620" y2="490" gradientUnits="userSpaceOnUse"><stop stop-color="#DDF6EC"/><stop offset="1" stop-color="#A9E1D0"/></linearGradient>
+    <linearGradient id="red" x1="290" y1="170" x2="430" y2="390" gradientUnits="userSpaceOnUse"><stop stop-color="#FF7A8D"/><stop offset="1" stop-color="#D83D5B"/></linearGradient>
+    <linearGradient id="teal" x1="100" y1="130" x2="260" y2="430" gradientUnits="userSpaceOnUse"><stop stop-color="#2B9B86"/><stop offset="1" stop-color="#17675F"/></linearGradient>
+    <filter id="shadow" x="120" y="80" width="500" height="430" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <circle cx="380" cy="260" r="220" fill="url(#bg)"/>
+  <circle cx="380" cy="260" r="176" stroke="#fff" stroke-opacity=".7" stroke-width="2" stroke-dasharray="5 12"/>
+  <ellipse cx="390" cy="435" rx="190" ry="30" fill="#15584F" opacity=".15" filter="url(#shadow)"/>
+  <path d="M126 425c15-81 65-129 132-129s117 48 132 129" fill="url(#teal)"/>
+  <circle cx="258" cy="195" r="53" fill="#B97858"/>
+  <path d="M207 188c2-51 34-78 77-68 22 5 36 22 39 48-24-8-45-18-59-33-10 21-29 38-57 53Z" fill="#253D43"/>
+  <path d="M218 245c18 19 60 21 80 0l14 27-53 53-54-53 13-27Z" fill="#fff"/>
+  <path d="M250 296h16l35 129H210l40-129Z" fill="#EAF7F2"/>
+  <path d="M460 425c9-72 49-113 105-113s96 41 105 113" fill="#F3B99A"/>
+  <circle cx="565" cy="213" r="48" fill="#8C5B48"/>
+  <path d="M519 205c1-44 28-67 64-61 19 3 33 19 36 42-18-5-34-14-47-26-9 18-25 32-53 45Z" fill="#253D43"/>
+  <path d="M525 259c15 17 49 18 65 0l13 24-44 43-45-43 11-24Z" fill="#EAF7F2"/>
+  <path d="M559 303h16l30 122h-99l37-122Z" fill="#D7EEE7"/>
+  <path d="M334 171c0-14 11-25 25-25h77c14 0 25 11 25 25v141c0 14-11 25-25 25h-77c-14 0-25-11-25-25V171Z" fill="#fff" stroke="#D8EDE5" stroke-width="5"/>
+  <path d="M359 173h77v112c0 10-8 18-18 18h-41c-10 0-18-8-18-18V173Z" fill="url(#red)"/>
+  <path d="M374 146v-22h47v22" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+  <path d="M397 203c-12-17-38-4-26 17l26 30 26-30c12-21-14-34-26-17Z" fill="#fff"/>
+  <path d="M397 337v46m-18-18h36" stroke="#E34B64" stroke-width="8" stroke-linecap="round"/>
+  <path d="M290 353c27-28 54-34 80-20" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  <path d="M450 353c-20-22-42-27-62-16" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="137" cy="145" r="13" fill="#F4B64F"/><circle cx="625" cy="120" r="9" fill="#fff"/><path d="m610 358 8 17 18 3-13 12 3 18-16-9-16 9 3-18-13-12 18-3 8-17Z" fill="#F4B64F"/>
+  <rect x="72" y="350" width="114" height="46" rx="14" fill="#fff"/><circle cx="95" cy="373" r="9" fill="#36B58B"/><path d="m91 373 3 3 6-7" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="112" y="378" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#27554D">Care connects</text>
+</svg>

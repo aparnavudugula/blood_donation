@@ -1,0 +1,31 @@
+LIFELINK AI — QUICK START (WINDOWS)
+
+1. Extract this ZIP.
+2. Open the lifelink-ai folder in VS Code.
+3. Copy server/.env.example to server/.env.
+4. Add your MongoDB connection string as MONGO_URI and a long random JWT_SECRET.
+5. Open PowerShell in the lifelink-ai folder.
+6. Run: npm install
+7. Run: npm run build
+8. Run: npm run dev
+9. Open the exact Local URL printed by Vite (usually http://localhost:5173).
+
+If port 5000 is already in use:
+- Stop the previous LifeLink terminal with Ctrl+C.
+- Or run: netstat -ano | findstr :5000
+- Use the PID in the last column: taskkill /PID <PID> /F
+
+If Vite uses port 5174, the backend also permits that local origin.
+
+Separate terminals if needed:
+- Terminal 1: npm run dev:server
+- Terminal 2: npm run dev:client
+
+Login / registration and saved blood requests require a working MongoDB connection and JWT_SECRET.
+The assistant has built-in platform guidance; an OpenAI key is optional.
+
+Demo donor and facility records are illustrative only. The app does not confirm live blood inventory, donor eligibility, compatibility or emergency response. Contact a registered hospital blood bank for urgent needs.
+
+
+MONGODB-FREE SIGNUP/LOGIN (V6):
+You do not need MongoDB to create an account or sign in. Accounts are saved locally in server/data/users.json (created automatically). Blood request database features still require MongoDB in this version.
